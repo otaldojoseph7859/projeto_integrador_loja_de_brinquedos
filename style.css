@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial;
+    background-color: white;
+    color: #2D2D2D;
+    text-align: center;
+}
+
+/* CABEÇALHO */
+
+header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header img {
+    width: 80px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2D2D2D;
+    font-weight: bold;
+    margin: 10px;
+}
+
+/* PESQUISA */
+
+input {
+    padding: 10px;
+    width: 250px;
+}
+
+.pesquisa button {
+    background-color: #00BCD4;
+    color: white;
+ }
+
+ .pesquisa input {
+    border-radius: 1000px;
+ }
+
+/* BOTÕES */
+
+button {
+    border: none;
+    padding: 12px 20px;
+    font-weight: bold;
+}
+
+.entrar {
+    background-color: #FFC107;
+}
+
+/* BANNER PRINCIPAL */
+
+.banner-principal {
+    background-color: #FFC107;
+    padding: 80px 20px;
+}
+
+.banner-principal h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.banner-principal p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.botao-banner {
+    background-color: #FF5722;
+    color: white;
+    text-decoration: none;
+    padding: 13px 28px;
+    font-weight: bold;
+}
+
+/* PRODUTOS EM DESTAQUE */
+
+.marcas {
+    margin: 30px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.destaque {
+    width: 200px;
+    margin: 15px;
+}
+
+.destaque img {
+    width: 200px;
+    height: 200px;
+}
+
+.destaque p {
+    color: #FF5722;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.destaque button {
+    background-color: #FF5722;
+    color: white;
+    width: 200px;
+    
+}
+
+/* BANNERS DAS CATEGORIAS */
+
+
+.banner {
+    margin: 40px;
+    padding: 50px;
+    background-color: #00BCD4;
+    color: #2D2D2D;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.banner h2 {
+    font-size: 30px;
+}
+
+.esportes {
+    background-color: #00BCD4;
+}
+
+.jogos {
+    background-color: #FFC107;
+}
+
+.feminina {
+    background-color: #FF5722;
+    color: white;
+}
+
+
+/* CARDS DE PRODUTOS */
+
+.produtos {
+    margin: 25px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+
+.produto {
+    width: 200px;
+    margin: 15px;
+  
+}
+
+.produto img {
+    width: 200px;
+    height: 200px;
+}
+
+.produto h3 {
+    font-size: 16px;
+        margin: 10px
+}
+
+.produto button {
+     background-color: #FF5722;
+    color: white;
+}
+
+footer {
+    background-color: #FFC107;
+    color: #2D2D2D;
+    text-align: center;
+    padding: 30px;
+    margin-top: 30px;
+}
+
+footer img {
+    width: 80px;
+}
+
